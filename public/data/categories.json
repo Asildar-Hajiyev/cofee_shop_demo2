@@ -1,0 +1,27 @@
+[
+  {
+    "id": "all",
+    "name": "Hamısı",
+    "description": "Bütün içkilər və şirniyyatlar"
+  },
+  {
+    "id": "hot-coffee",
+    "name": "İsti Qəhvə",
+    "description": "Təzə üyüdülmüş espresso əsaslı klassiklər"
+  },
+  {
+    "id": "cold-coffee",
+    "name": "Soyuq Qəhvə",
+    "description": "Buzlu və soyuq dəmlənmiş təravətli içkilər"
+  },
+  {
+    "id": "tea-matcha",
+    "name": "Çay & Matcha",
+    "description": "Yapon matcha və xüsusi yarpaq çaylar"
+  },
+  {
+    "id": "desserts",
+    "name": "Şirniyyatlar",
+    "description": "Gündəlik təzə bişirilən kruassan və tortlar"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "name": "Roast & Bloom",
+  "tagline": "Hər fincanda təbii aroma və sakitlik",
+  "description": "Bakının mərkəzində xüsusi seçilmiş dənələrdən hazırlanan qəhvələr və gündəlik təzə şirniyyatlar.",
+  "address": "Nizami küçəsi 84, Səbail rayonu, Bakı",
+  "phone": "+994 12 490 25 18",
+  "email": "salam@roastandbloom.az",
+  "instagram": "@roastandbloom.baku",
+  "hours": [
+    { "days": "Bazar ertəsi – Cümə", "time": "08:00 – 22:00" },
+    { "days": "Şənbə", "time": "09:00 – 23:00" },
+    { "days": "Bazar", "time": "09:30 – 22:00" }
+  ],
+  "features": [
+    {
+      "title": "Xüsusi Qovurma",
+      "description": "Hər həftə kiçik partiyalarla təzə qovrulan 100% Arabica dənələri."
+    },
+    {
+      "title": "Təbii Tərkib",
+      "description": "Ev üsulu hazırlanan siroplar, orqanik süd və bitki mənşəli alternativlər."
+    },
+    {
+      "title": "Rahat Mühit",
+      "description": "İşləmək, kitab oxumaq və dostlarla görüşmək üçün sakit və işıqlı məkan."
+    }
+  ]
+}

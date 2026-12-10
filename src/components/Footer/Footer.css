@@ -1,0 +1,123 @@
+.footer {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  padding-top: 52px;
+  margin-top: 64px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+  padding-bottom: 40px;
+}
+
+.footer-right-cols {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 28px;
+}
+
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+  margin-bottom: 12px;
+}
+
+.footer-desc {
+  color: #cbbdb3;
+  font-size: 0.92rem;
+  max-width: 380px;
+  margin-bottom: 18px;
+}
+
+.footer-contact-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: #e4d8cc;
+}
+
+.footer-contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-heading {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--accent-gold);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.footer-hours-list,
+.footer-nav-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.9rem;
+}
+
+.footer-hours-list li {
+  display: flex;
+  flex-direction: column;
+  color: #cbbdb3;
+}
+
+.footer-hours-list strong {
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+.footer-nav-list a {
+  color: #cbbdb3;
+  transition: color var(--transition);
+}
+
+.footer-nav-list a:hover {
+  color: var(--accent-gold);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 18px 0;
+}
+
+.footer-bottom-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.85rem;
+  color: #a8998f;
+}
+
+.footer-note {
+  color: var(--accent-gold);
+}
+
+@media (max-width: 768px) {
+  .footer-grid,
+  .footer-right-cols {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .footer-bottom-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
